@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit log | DPDP Shield</title>
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/types.js" defer></script>
+<script src="/static/audit.js" defer></script>
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="/"><span class="redact" aria-hidden="true"></span>DPDP Shield</a>
+  <nav><a href="/">Demo</a><a href="/audit" aria-current="page">Audit log</a></nav>
+</header>
+<main>
+  <section class="hero small">
+    <h1>Audit log</h1>
+    <p>Everything the system stores about a call is on this page. Message text is never saved, only a fingerprint (SHA-256 hash) of the masked version.</p>
+  </section>
+
+  <section class="totals">
+    <div class="card"><strong id="calls">–</strong><span>calls logged</span></div>
+    <div class="card"><strong id="users">–</strong><span>users</span></div>
+    <div class="card"><strong id="items">–</strong><span>items masked</span></div>
+  </section>
+
+  <section class="card">
+    <h2>Items masked by type</h2>
+    <p id="no-types" class="fine" hidden>Nothing masked yet.</p>
+    <dl id="types" class="bars"></dl>
+  </section>
+
+  <section class="card">
+    <h2>Consent log</h2>
+    <p id="status" class="fine" role="status">Loading…</p>
+    <div class="scroll" tabindex="0" role="region" aria-label="Consent log table">
+      <table>
+        <thead><tr><th>Time</th><th>User</th><th>Purpose</th><th>Masked</th><th>Hash</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<footer>User IDs and hashes are shortened here because this page is public.</footer>
+</body>
+</html>

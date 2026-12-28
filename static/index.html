@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DPDP Shield</title>
+<meta name="description" content="A privacy proxy that masks personal data before a message reaches an AI model.">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/types.js" defer></script>
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="/"><span class="redact" aria-hidden="true"></span>DPDP Shield</a>
+  <nav><a href="/" aria-current="page">Demo</a><a href="/audit">Audit log</a></nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Gemini gets the question, not the Aadhaar <span class="strike" tabindex="0">number<span class="under" aria-hidden="true">nice try</span></span>.</h1>
+    <p>DPDP Shield sits between any app and its AI model. It masks personal data, logs consent, and erases a user's records on request. Built around India's DPDP rules.</p>
+  </section>
+
+  <form id="form" class="card composer">
+    <div class="row">
+      <label for="message">Message</label>
+      <div class="samples" role="group" aria-label="Sample messages">
+        <span>Try:</span>
+        <button type="button" data-sample="support">Refund</button>
+        <button type="button" data-sample="KYC-help">KYC</button>
+        <button type="button" data-sample="general">Card and password</button>
+        <button type="button" data-sample="clean">No personal data</button>
+      </div>
+    </div>
+    <textarea id="message" rows="4" maxlength="2000" required spellcheck="false"></textarea>
+    <div class="row actions">
+      <label class="purpose">Purpose
+        <select id="purpose">
+          <option value="support">Support</option>
+          <option value="KYC-help">KYC help</option>
+          <option value="payments">Payments</option>
+        </select>
+      </label>
+      <button id="send" class="primary">I consent, mask and send</button>
+    </div>
+    <p class="fine">By sending, you agree that the masked text goes to Google Gemini for the purpose above. Use fake details only.</p>
+    <p id="form-error" class="error" role="alert" hidden></p>
+  </form>
+
+  <section class="compare" aria-live="polite">
+    <article class="card">
+      <h2>What you typed</h2>
+      <p id="original" class="text empty">Your message will appear here with personal data highlighted.</p>
+    </article>
+    <article class="card">
+      <h2>What Gemini received</h2>
+      <p id="masked" class="text empty">The masked version will appear here.</p>
+    </article>
+  </section>
+
+  <section id="why" class="card" hidden>
+    <h2>Why each item was masked</h2>
+    <ul id="reasons"></ul>
+  </section>
+
+  <section class="card reply">
+    <h2>Gemini's reply</h2>
+    <p id="reply" class="text empty" aria-live="polite">Gemini answers using only the masked version.</p>
+  </section>
+
+  <section class="card data">
+    <div>
+      <p class="counter">Items masked this session: <strong id="counter">0</strong></p>
+      <p class="fine">Your pseudonymous ID: <code id="user"></code></p>
+    </div>
+    <button id="erase" class="danger" type="button">Erase my data</button>
+    <p id="erased" class="done" role="status" hidden></p>
+  </section>
+
+  <section class="how">
+    <h2>How it works</h2>
+    <p>Under India's DPDP Act and Rules, whoever collects personal data must have a valid basis such as consent, protect the data, and erase it when it is no longer needed. DPDP Shield puts those duties in front of the model: identifiers become typed placeholders before the text leaves the server, and each call is logged with its purpose but never its text. One request deletes everything held about a user. This demo uses Gemini, but any app can call the same filter in front of any model.</p>
+  </section>
+</main>
+<footer class="tagline">Some things are best left <span class="bar-mask" tabindex="0"><span>unsaid</span></span></footer>
+</body>
+</html>

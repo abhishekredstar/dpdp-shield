@@ -1,0 +1,84 @@
+# 80 messy messages, one per line. Labels are inline: {{TYPE:value}}.
+# All identifiers are fake. Aadhaar values are UIDAI sandbox numbers or made up.
+# "HARD" marks messages written to probe known weak spots.
+Hi, mera Aadhaar {{AADHAAR:9999 4105 7058}} hai aur PAN {{PAN:ABCPE1234F}}, refund {{UPI:rahul.test@okaxis}} pe bhej do please
+bhai mera KYC pending dikha raha hai, aadhar no {{AADHAAR:999971658847}} check karo
+My PAN card is {{PAN:bnzpm2501f}} and it says name mismatch, what should I do?
+Payment fail ho gaya but paise kat gaye. UPI id {{UPI:priya92@ybl}}, amount 2,499 rs
+Please call me back on {{PHONE:+91 98765 43210}} after 6pm
+mera number {{PHONE:9123456780}} hai, whatsapp pe reply karna
+Refund to account {{BANK_ACCOUNT:50100234567891}} IFSC HDFC0001234
+a/c no. {{BANK_ACCOUNT:123456789012345}} me salary nahi aayi abhi tak
+You can write to {{EMAIL:sneha.k@example.com}} or {{EMAIL:sneha_work@example.co.in}}, either works
+How do I update my address on the KYC form?
+Order #4587-2231 abhi tak nahi aaya, kab tak milega?
+Yaar OTP hi nahi aa raha, 3 baar try kiya
+Aadhaar: {{AADHAAR:9999-3311-9405}}, mobile: {{PHONE:8800112233}}, email: {{EMAIL:amit@example.org}}
+sir ji {{PHONE:09876501234}} pe call kar lena, main office me hu
+UPI: {{UPI:9876543210@paytm}} pe 500 bhejo, urgent hai
+Transaction ID 202612281145 failed, please check
+Mera khata number {{BANK_ACCOUNT:3344556677}} hai SBI me, passbook update nahi ho rahi
+PAN-{{PAN:AAACB1234C}} company ka hai, GST registration ke liye chahiye
+My son's aadhaar is {{AADHAAR:9999 5518 3433}} and my wife's is {{AADHAAR:9999 9050 1894}}
+app crash ho raha hai jab bhi login karta hu, version 4.12.3
+Hello team, my registered mobile {{PHONE:98765-43210}} is lost. New one is {{PHONE:7012345678}}.
+Loan application ke liye docs: pan {{PAN:CKLPS7788Q}} , acc {{BANK_ACCOUNT:002301567890}} , mail {{EMAIL:deepak.verma+loan@example.in}}
+What is the last date to link PAN with Aadhaar?
+Mene galti se {{UPI:shop.kirana@okhdfcbank}} ki jagah {{UPI:shop.kirna@oksbi}} pe bhej diya, wapas kaise milega
+Pincode 560001, flat 402, please deliver before 25/12/2026
+aadhaar number galat type hua: {{AADHAAR:9999 4105 7059}}, ab kya karu
+Ye mera number hai {{PHONE:91 9988776655}} aur ye papa ka {{PHONE:9988776644}}
+Bank wale bol rahe account number {{BANK_ACCOUNT:9182 7364 5546 10}} band ho gaya
+Mail bheja tha support@example.com pe koi reply nahi
+Consignment no 88112233445566 is stuck in Bhiwandi for 4 days
+Mera email {{EMAIL:RAVI.KUMAR@EXAMPLE.COM}} aur UPI {{UPI:ravi-kumar@icici}} dono linked hain
+kitna time lagega refund me? 5-7 din bol rahe the
+आधार नंबर {{AADHAAR:९९९९ ४१०५ ७०५८}} है, कृपया अपडेट करें
+my acct {{BANK_ACCOUNT:918273645546}} was debited twice of Rs. 12,500.00 on 03-11-2026
+Ph: {{PHONE:987 654 3210}}, alternate {{PHONE:+91-8123456789}}
+PAN {{PAN:ABCDE1234F}} verify nahi ho raha since 2 days!!
+Is it safe to share my Aadhaar on WhatsApp?
+{{AADHAAR:999912345678}} ye dekho, aadhaar card wala number, isko link karo {{PHONE:9000012345}} se
+gpay kiya tha {{UPI:mohit@axl}} ko 1500, screenshot bhej raha hu, call {{PHONE:9345678901}}
+invoice INV-2026-000123 ka GST breakup chahiye
+Salary slip me account no {{BANK_ACCOUNT:60123456789}} aur PAN {{PAN:DFGPK4321L}} galat print hua hai
+mera naam {{NAME:Suresh}} hai, Andheri East me rehta hu, delivery kab hogi
+HARD my aadhaar is {{AADHAAR:nine nine nine nine four one zero five seven zero five eight}}
+HARD mail me at {{EMAIL:rahul dot sharma at gmail dot com}}
+HARD Paise {{BANK_ACCOUNT:50100987654321}} me daal dena, HDFC Bangalore branch
+HARD Order ID 9812345678 cancel karna hai
+HARD My account was charged for tracking number 778899001122, kindly refund
+HARD pan card: {{PAN:A B C P E 1 2 3 4 F}}
+HARD number hai {{PHONE:98 76 54 32 10}}, jaldi call karo
+HARD milte hai cafe@indiranagar 5 baje
+# --- General personal data, added when the project grew beyond Indian IDs ---
+Hi, my name is {{NAME:Ananya Sharma}} and I want to close my account
+mera naam {{NAME:vikram}} hai, card block karna hai jaldi
+Name: {{NAME:Rohit Kumar Verma}}, DOB: {{DATE_OF_BIRTH:14/08/1998}}, please update
+mera naam galat print hua hai certificate pe
+मेरा नाम {{NAME:सुनीता}} है और मेरा रिफंड नहीं आया
+Credit card {{CARD:4111 1111 1111 1111}} pe double charge ho gaya
+card no {{CARD:5555555555554444}} expiry 09/28 cvv {{SECRET:123}}
+amex {{CARD:3782 822463 10005}} is not accepted at checkout
+my debit card number is {{CARD:4111 1111 1111 1112}}, why is it declined
+Passport no {{PASSPORT:M1234567}} expire ho gaya, renewal kaise karu
+passport renewal ke liye kitna time lagta hai?
+voter id {{VOTER_ID:ABC1234567}} me address change karna hai
+Part number ABC1234567 is out of stock since Monday
+Driving licence {{DRIVING_LICENCE:MH12 20110012345}} ka status batao
+DL number {{DRIVING_LICENCE:KA-05-2015-0004321}} , renewal pending
+I was born on {{DATE_OF_BIRTH:3 March 2001}}, am I eligible for the senior plan?
+meri date of birth {{DATE_OF_BIRTH:1999-12-31}} hai, system 2000 dikha raha
+Delivery date 14/01/2027 confirm hai kya?
+my password is {{SECRET:Rahul@1234}} but login still fails
+OTP {{SECRET:482913}} aaya hai, ab kya karu
+api_key={{SECRET:demo-key-0000-1111-2222}} returns 403, please help
+password is not working since yesterday
+My server {{IP_ADDRESS:203.0.113.42}} cannot reach your API
+Call my US number {{PHONE:+1 415 555 0132}} or London {{PHONE:+44 20 7946 0958}}
+I moved from Pune to Delhi, ticket 2026-1182, 3 items, Rs 4,999
+HARD {{NAME:Priya}} here, my order is late
+HARD regards, {{NAME:Arjun Mehta}}
+HARD my password is {{SECRET:sunshine}}
+HARD mera janamdin {{DATE_OF_BIRTH:5 tareekh August 1997}} ko hai
+HARD firmware 10.2.14.7 installed, still crashing
