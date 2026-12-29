@@ -38,6 +38,7 @@ flowchart LR
 ```
 
 - The raw message exists only in memory while a request is being handled. It is never stored or logged.
+- The demo page highlights personal data as you type. It does this by sending the text to `POST /mask` on this server, which stores nothing and calls no model.
 - `shield/llm.py` is the only file that calls Gemini. It scans the text again and refuses to send anything that still matches a detector.
 - The consent record is written before the call to Gemini. If it cannot be written, nothing is sent.
 - If Gemini drops the connection, times out or hits its quota, the call is retried once with a second small model. If that fails too, the page says why.

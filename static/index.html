@@ -18,7 +18,7 @@
 
 <main>
   <section class="hero">
-    <h1>Gemini gets the question, not the Aadhaar <span class="strike" tabindex="0">number<span class="under" aria-hidden="true">nice try</span></span>.</h1>
+    <h1>Gemini gets the question, not the Aadhaar <span class="strike" tabindex="0"><span class="sr">number</span><span class="digits" aria-hidden="true">9999 4105 7058</span><span class="under" aria-hidden="true">nice try</span></span>.</h1>
     <p>DPDP Shield sits between any app and its AI model. It masks personal data, logs consent, and erases a user's records on request. Built around India's DPDP rules.</p>
   </section>
 
@@ -33,7 +33,11 @@
         <button type="button" data-sample="clean">No personal data</button>
       </div>
     </div>
-    <textarea id="message" rows="4" maxlength="2000" required spellcheck="false"></textarea>
+    <div class="field">
+      <div id="backdrop" class="backdrop" aria-hidden="true"></div>
+      <textarea id="message" rows="4" maxlength="2000" required spellcheck="false" aria-describedby="live"></textarea>
+    </div>
+    <p id="live" class="live"></p>
     <div class="row actions">
       <label class="purpose">Purpose
         <select id="purpose">
@@ -44,19 +48,29 @@
       </label>
       <button id="send" class="primary">I consent, mask and send</button>
     </div>
-    <p class="fine">By sending, you agree that the masked text goes to Google Gemini for the purpose above. Use fake details only.</p>
+    <p class="fine">By sending, you agree that the masked text goes to Google Gemini for the purpose above. Before that, this server checks the text as you type and stores nothing. Use fake details only.</p>
     <p id="form-error" class="error" role="alert" hidden></p>
   </form>
 
-  <section class="compare" aria-live="polite">
-    <article class="card">
-      <h2>What you typed</h2>
-      <p id="original" class="text empty">Your message will appear here with personal data highlighted.</p>
-    </article>
-    <article class="card">
-      <h2>What Gemini received</h2>
-      <p id="masked" class="text empty">The masked version will appear here.</p>
-    </article>
+  <section id="checkpoint" class="checkpoint" aria-label="Checkpoint">
+    <ol id="rail" class="rail" data-at="you">
+      <li data-stop="you">You</li>
+      <li data-stop="shield">Shield</li>
+      <li data-stop="gemini">Gemini</li>
+      <li class="envelope" aria-hidden="true"></li>
+    </ol>
+    <p id="status" class="status" role="status">Send a message to see it go through the checkpoint.</p>
+    <div class="compare">
+      <article id="paper-original" class="card">
+        <h2>What you typed</h2>
+        <p id="original" class="text empty">Your message will appear here with personal data highlighted.</p>
+      </article>
+      <article id="paper-masked" class="card">
+        <h2 id="masked-title">What Gemini received</h2>
+        <p id="masked" class="text empty">The masked version will appear here.</p>
+        <span id="stamp" class="stamp" hidden></span>
+      </article>
+    </div>
   </section>
 
   <section id="why" class="card" hidden>
@@ -75,6 +89,11 @@
       <p class="fine">Your pseudonymous ID: <code id="user"></code></p>
     </div>
     <button id="erase" class="danger" type="button">Erase my data</button>
+    <div id="shredder" class="shredder" aria-hidden="true" hidden>
+      <div class="feed"><div class="slip"></div></div>
+      <div class="slot"></div>
+      <div id="strips" class="strips"></div>
+    </div>
     <p id="erased" class="done" role="status" hidden></p>
   </section>
 
